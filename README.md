@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm XyRon 👋
 
-<!--
-**tanjiroxir/tanjiroxir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a curious developer who enjoys learning how technology works and turning ideas into projects.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning **Python** and **Web Development**
+- 💻 Exploring **AI, Software Development, and Modern Web Technologies**
+- 🛠️ Building **XiR Nexus** — a project I'm developing and improving step by step.
+- 🎯 Interested in creating useful, creative, and well-designed digital experiences.
+
+## 🧰 Technologies I'm Exploring
+
+- Python
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Supabase
+- Web Application Development
+
+## 📌 Featured Project
+
+### XiR Nexus
+
+A project in progress. More details and updates will be shared as development continues.
+
+## 🤝 Connect
+
+Feel free to explore my repositories and follow along as I learn, build, and improve.
+
+---
+
+⭐ Thanks for visiting my profile!
